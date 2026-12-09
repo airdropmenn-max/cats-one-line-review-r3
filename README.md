@@ -8,7 +8,7 @@ A program that writes one line: the review a cat would write about its human's l
 
 The line it writes:
 
-> You work late for salmon I never taste, date people who sneeze at me, and wonder why I sleep on your résumé: it's the only place your life looks good on paper.
+> You work late for salmon I never taste, date people who sneeze at me, and wonder why I sleep on your head: I'm the headhunter — and you're hired.
 
 ## Run it
 
